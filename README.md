@@ -16,16 +16,18 @@ Para executar os arquivos, o GCC precisa estar instalado no seu computador.
 - `exercicio6.c`: Verificador de números primos.
 
 ##  Compilação e Uso
-Para rodar qualquer exercício, utilize o GCC:
+Para rodar qualquer exercício, utilize os comandos do GCC:
 
 1. Compile:
    ```bash
    gcc nome_do_arquivo.c -o programa
    ```
-   - Em que 'programa' é o nome que você salvará o arquivo no seu computador
+   - Em que 'programa' é o nome que você salvará o arquivo executável no seu computador.
 
 2. Execute:
-   `./programa`
+
+   Linux e Mac: `./programa`
+   Windows: `.\programa`
 
 O programa é interativo: basta seguir as instruções exibidas no terminal.
 
